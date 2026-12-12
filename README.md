@@ -164,6 +164,19 @@ Dense layer + Softmax
 - Model explainability and calibrated confidence
 - Export inference API with FastAPI and deploy the UI
 
+## Screenshots
+
+## Dashboard
+<img width="1772" height="907" alt="image" src="https://github.com/user-attachments/assets/09de5eca-9772-4778-9faa-d5c3cfb03cf1" />
+
+## Uploading Audio File
+<img width="993" height="871" alt="image" src="https://github.com/user-attachments/assets/63737fb9-797a-4482-9cf7-eb21d6c51357" />
+
+## Emption Prediction
+<img width="1238" height="838" alt="image" src="https://github.com/user-attachments/assets/6ef3175a-d06c-4fcc-8e9b-071f4713dc5e" />
+
+
 ## 👩‍💻 Author
 
-Add your name, internship/program details, and repository link here.
+Shravani Dushil Desai
+shravanidesai052@gmail.com
