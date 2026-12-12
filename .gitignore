@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+data/
+models/*.keras
+models/*.h5
+models/*.weights.h5
+!models/.gitkeep
+.streamlit/secrets.toml
